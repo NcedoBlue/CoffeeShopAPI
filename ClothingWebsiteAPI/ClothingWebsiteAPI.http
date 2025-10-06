@@ -1,0 +1,6 @@
+@ClothingWebsiteAPI_HostAddress = http://localhost:5119
+
+GET {{ClothingWebsiteAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

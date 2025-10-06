@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34714.143
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeShopAPI", "CoffeeShopAPI.csproj", "{28A49CC8-631D-45AD-80BF-AC9C94D8998A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28A49CC8-631D-45AD-80BF-AC9C94D8998A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28A49CC8-631D-45AD-80BF-AC9C94D8998A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28A49CC8-631D-45AD-80BF-AC9C94D8998A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28A49CC8-631D-45AD-80BF-AC9C94D8998A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {58DA3E58-C8F6-4DC0-B34E-4E497F4917FE}
+	EndGlobalSection
+EndGlobal
